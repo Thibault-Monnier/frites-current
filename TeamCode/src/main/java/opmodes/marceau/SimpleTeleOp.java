@@ -34,6 +34,7 @@ public class SimpleTeleOp extends OpMode{
         fr.setPower(motorTurn);
         bl.setPower(-motorTurn);
         br.setPower(motorTurn);
+
         TelemetryHandler.addData("Front Left :", fl.getPower());
         TelemetryHandler.addData("Front Right :", fr.getPower());
         TelemetryHandler.addData("Back Left :", bl.getPower());
