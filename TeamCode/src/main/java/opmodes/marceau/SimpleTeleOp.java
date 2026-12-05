@@ -17,10 +17,10 @@ public class SimpleTeleOp extends OpMode{
     @Override
     public void init() {
         TelemetryHandler.addData("Hello, I am SimpleTeleOp");
-        fl = hardwareMap.get(DcMotor.class, (SerialNumber) fl);
-        fr = hardwareMap.get(DcMotor.class, (SerialNumber) fr);
-        bl = hardwareMap.get(DcMotor.class, (SerialNumber) bl);
-        br = hardwareMap.get(DcMotor.class, (SerialNumber) br);
+        fl = hardwareMap.get(DcMotor.class, fl);
+        fr = hardwareMap.get(DcMotor.class, fr);
+        bl = hardwareMap.get(DcMotor.class, bl);
+        br = hardwareMap.get(DcMotor.class, br);
     }
     public void loop() {
 
