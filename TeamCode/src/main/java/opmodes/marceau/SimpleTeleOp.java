@@ -14,6 +14,14 @@ public class SimpleTeleOp extends OpMode{
     private DcMotor fr;
     private DcMotor bl;
     private DcMotor br;
+
+    public SimpleTeleOp(DcMotor fl, DcMotor fr, DcMotor bl, DcMotor br) {
+        this.fl = fl;
+        this.fr = fr;
+        this.bl = bl;
+        this.br = br;
+    }
+
     @Override
     public void init() {
         TelemetryHandler.addLine("- Hello, I am SimpleTeleOp");
