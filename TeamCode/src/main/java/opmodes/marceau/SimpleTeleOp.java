@@ -16,11 +16,11 @@ public class SimpleTeleOp extends OpMode{
     private DcMotor br;
     @Override
     public void init() {
-        TelemetryHandler.addData("Hello, I am SimpleTeleOp");
-        fl = hardwareMap.get(DcMotor.class, fl);
-        fr = hardwareMap.get(DcMotor.class, fr);
-        bl = hardwareMap.get(DcMotor.class, bl);
-        br = hardwareMap.get(DcMotor.class, br);
+        TelemetryHandler.addLine("- Hello, I am SimpleTeleOp");
+        fl = hardwareMap.get(DcMotor.class, "fl");
+        fr = hardwareMap.get(DcMotor.class, "fr");
+        bl = hardwareMap.get(DcMotor.class, "bl");
+        br = hardwareMap.get(DcMotor.class, "br");
     }
     public void loop() {
         double motorPower = -gamepad1.left_stick_y;
