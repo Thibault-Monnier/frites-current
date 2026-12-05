@@ -23,6 +23,11 @@ public class SimpleTeleOp extends OpMode{
         br = hardwareMap.get(DcMotor.class, br);
     }
     public void loop() {
+        double motorPower = -gamepad1.left_stick_y;
+        fl.setPower(motorPower);
+        fr.setPower(motorPower);
+        bl.setPower(motorPower);
+        br.setPower(motorPower);
 
 
 
