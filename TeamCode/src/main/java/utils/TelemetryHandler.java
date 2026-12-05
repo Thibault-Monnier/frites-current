@@ -41,4 +41,8 @@ public class TelemetryHandler {
         }
         return telemetry;
     }
+
+    public static void addData(String s) {
+
+    }
 }
