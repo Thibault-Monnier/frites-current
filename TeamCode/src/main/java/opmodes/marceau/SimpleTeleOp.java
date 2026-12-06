@@ -1,19 +1,25 @@
 package opmodes.marceau;
 
+import com.acmerobotics.dashboard.config.Config;
+import com.bylazar.configurables.annotations.Configurable;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import utils.TelemetryHandler;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.SerialNumber;
+import com.qualcomm.robotcore.hardware.Gamepad;
 
-
+@Config
+@Configurable
+@TeleOp
 public class SimpleTeleOp extends OpMode{
 
     private DcMotor fl;
     private DcMotor fr;
     private DcMotor bl;
     private DcMotor br;
+    public static double SPEED_COEFF = 1;
     @Override
     public void init() {
         TelemetryHandler.addLine("- Hello, I am SimpleTeleOp");
@@ -24,16 +30,16 @@ public class SimpleTeleOp extends OpMode{
     }
     public void loop() {
         double motorPower = -gamepad1.left_stick_y;
-        fl.setPower(motorPower);
-        fr.setPower(motorPower);
-        bl.setPower(motorPower);
-        br.setPower(motorPower);
+        fl.setPower(motorPower * SPEED_COEFF);
+        fr.setPower(motorPower * SPEED_COEFF);
+        bl.setPower(motorPower * SPEED_COEFF);
+        br.setPower(motorPower * SPEED_COEFF);
 
         double motorTurn = gamepad1.right_stick_x;
-        fl.setPower(-motorTurn);
-        fr.setPower(motorTurn);
-        bl.setPower(-motorTurn);
-        br.setPower(motorTurn);
+        fl.setPower(-motorTurn * SPEED_COEFF);
+        fr.setPower(motorTurn * SPEED_COEFF);
+        bl.setPower(-motorTurn * SPEED_COEFF);
+        br.setPower(motorTurn * SPEED_COEFF);
 
         TelemetryHandler.addData("Front Left :", fl.getPower());
         TelemetryHandler.addData("Front Right :", fr.getPower());
