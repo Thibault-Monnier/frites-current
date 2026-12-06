@@ -29,7 +29,7 @@ public class SimpleTeleOp extends OpMode{
         bl.setPower(motorPower);
         br.setPower(motorPower);
 
-        double motorTurn = gamepad1.left_stick_x;
+        double motorTurn = gamepad1.right_stick_x;
         fl.setPower(-motorTurn);
         fr.setPower(motorTurn);
         bl.setPower(-motorTurn);
