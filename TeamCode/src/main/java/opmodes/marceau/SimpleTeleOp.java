@@ -15,8 +15,7 @@ import com.qualcomm.robotcore.hardware.Gamepad;
 @Config
 @Configurable
 @TeleOp (
-        name = "Marceau's TeleOp",
-        group = GroupConstants.MARCEAU_GROUP
+        name = "Marceau's TeleOp", group = GroupConstants.MARCEAU_GROUP
 )
 public class SimpleTeleOp extends OpMode{
 
