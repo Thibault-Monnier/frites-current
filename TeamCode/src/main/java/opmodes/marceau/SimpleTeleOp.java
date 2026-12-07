@@ -9,8 +9,8 @@ import opmodes.GroupConstants;
 import utils.TelemetryHandler;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.DcMotor;
-import opmodes.GroupConstants;
-import utils.TelemetryHandler;
+import com.qualcomm.robotcore.util.SerialNumber;
+import com.qualcomm.robotcore.hardware.Gamepad;
 
 @Config
 @Configurable
